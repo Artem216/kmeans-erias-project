@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+openpyxl
+scikit-learn  # только для эксперимента на Iris и сверки с эталоном

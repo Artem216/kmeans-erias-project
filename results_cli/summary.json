@@ -1,0 +1,14 @@
+{
+  "n_clusters": 3,
+  "cluster_sizes": {
+    "0": 50,
+    "1": 47,
+    "2": 53
+  },
+  "metrics": {
+    "inertia": 139.82049635974977,
+    "silhouette": 0.4599482391671157,
+    "davies_bouldin": 0.8335949464754334,
+    "iterations": 6.0
+  }
+}
